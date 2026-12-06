@@ -1,6 +1,11 @@
 {
   "name": "@atls/auth-rpc",
   "version": "0.0.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/services.git",
+    "directory": "auth/rpc/auth"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {

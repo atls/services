@@ -1,6 +1,11 @@
 {
   "name": "@atls/files-rpc-client",
   "version": "0.0.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/services.git",
+    "directory": "files/rpc/files-rpc-client"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {
